@@ -1,0 +1,19 @@
+# Obsidian: estado de ventanas y pestañas (cambia todo el tiempo)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Papelera de Obsidian
+.trash/
+
+# Accesos directos de Google Drive (no son archivos reales)
+*.gdoc
+*.gsheet
+*.gslides
+*.gdraw
+*.gform
+*.gmap
+*.gsite
+
+# Archivos que crea Windows
+desktop.ini
+Thumbs.db
